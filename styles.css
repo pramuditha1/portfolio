@@ -139,7 +139,7 @@ img {
 }
 
 .section {
-    padding: 120px 0;
+    padding: 90px 0;
     position: relative;
 }
 
@@ -421,6 +421,48 @@ img {
     animation-delay: 1.2s;
 }
 
+.proof-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 36px;
+    opacity: 0;
+    animation: slideUp 0.8s ease forwards;
+    animation-delay: 1.6s;
+}
+
+.proof-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 12px;
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+.proof-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-2px);
+}
+
+.proof-number {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--secondary);
+    line-height: 1.2;
+}
+
+.proof-label {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--text-lighter);
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
 .hero-social {
     display: flex;
     gap: 16px;
@@ -634,6 +676,72 @@ img {
 }
 
 /* ============================================
+   Expertise & Impact
+   ============================================ */
+.expertise-grid,
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.expertise-card,
+.impact-card {
+    background: var(--bg-card);
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.expertise-card:hover,
+.impact-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+}
+
+.expertise-index {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.8px;
+    margin-bottom: 10px;
+}
+
+.expertise-card h3,
+.impact-card h3 {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.expertise-card p,
+.impact-card p {
+    color: var(--text-light);
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.expertise-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.impact-metric {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ============================================
    Experience Timeline
    ============================================ */
 .timeline {
@@ -767,6 +875,26 @@ img {
     gap: 8px;
 }
 
+.more-details {
+    margin: 8px 0 18px;
+}
+
+.more-details summary {
+    color: var(--primary);
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.more-details summary:hover {
+    color: var(--accent);
+}
+
+.more-details[open] summary {
+    margin-bottom: 12px;
+}
+
 .tag {
     display: inline-block;
     padding: 5px 14px;
@@ -830,6 +958,32 @@ img {
     display: flex;
     flex-direction: column;
     gap: 18px;
+}
+
+.skill-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    background: rgba(99, 102, 241, 0.12);
+    color: #c7d2fe;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: var(--transition-fast);
+}
+
+.skill-chip:hover {
+    transform: translateY(-2px);
+    background: rgba(99, 102, 241, 0.22);
+    border-color: var(--border-hover);
 }
 
 .skill-item {
@@ -1246,6 +1400,16 @@ img {
         gap: 40px;
     }
 
+    .proof-strip {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 460px;
+    }
+
+    .expertise-grid,
+    .impact-grid {
+        grid-template-columns: 1fr;
+    }
+
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
@@ -1309,6 +1473,10 @@ img {
         padding: 80px 0;
     }
 
+    .proof-strip {
+        margin-top: 28px;
+    }
+
     .section-title {
         font-size: 2rem;
     }
@@ -1364,6 +1532,10 @@ img {
 
     .hero-cta {
         flex-direction: column;
+    }
+
+    .proof-strip {
+        grid-template-columns: 1fr;
     }
 
     .btn {

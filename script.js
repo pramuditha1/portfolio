@@ -109,32 +109,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Add fade-in class to elements
     const animateElements = document.querySelectorAll(
-        '.timeline-item, .project-card, .skill-category, .education-card, .contact-card, .about-text, .about-details'
+        '.timeline-item, .skill-category, .contact-card, .about-text, .about-details, .expertise-card, .impact-card, .proof-card'
     );
 
     animateElements.forEach(el => {
         el.classList.add('fade-in');
         fadeObserver.observe(el);
-    });
-
-    // --- Skill bar animation ---
-    const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const progressBars = entry.target.querySelectorAll('.skill-progress');
-                progressBars.forEach(bar => {
-                    const width = bar.style.width;
-                    bar.style.width = '0';
-                    setTimeout(() => {
-                        bar.style.width = width;
-                    }, 100);
-                });
-                skillObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.2 });
-
-    document.querySelectorAll('.skill-category').forEach(category => {
-        skillObserver.observe(category);
     });
 });
