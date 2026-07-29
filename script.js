@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Add fade-in class to elements
     const animateElements = document.querySelectorAll(
-        '.timeline-item, .skill-category, .contact-card, .about-text, .about-details, .expertise-card, .impact-card, .proof-card'
+        '.timeline-item, .skill-category, .contact-card, .about-text, .detail-card, .capability-card, .impact-card, .proof-card, .feature-card, .leadership-item, .platformnex-hero'
     );
 
     animateElements.forEach(el => {
