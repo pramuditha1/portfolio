@@ -163,8 +163,17 @@ img {
     width: 80px;
     height: 4px;
     background: var(--gradient);
-    margin: 20px auto 60px;
+    margin: 20px auto 48px;
     border-radius: 2px;
+}
+
+.section-intro {
+    text-align: center;
+    font-size: 1.05rem;
+    color: var(--text-light);
+    max-width: 720px;
+    margin: -24px auto 48px;
+    line-height: 1.7;
 }
 
 /* ============================================
@@ -577,6 +586,16 @@ img {
     align-items: start;
 }
 
+.about-grid-compact {
+    gap: 40px;
+    margin-bottom: 48px;
+}
+
+.about-text strong {
+    color: var(--secondary);
+    font-weight: 600;
+}
+
 .about-text p {
     font-size: 1.05rem;
     color: var(--text-light);
@@ -675,6 +694,47 @@ img {
     color: var(--accent);
 }
 
+.capability-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.capability-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px 24px;
+    transition: var(--transition);
+}
+
+.capability-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
+}
+
+.capability-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.8px;
+    margin-bottom: 10px;
+}
+
+.capability-card h3 {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.capability-card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.65;
+}
+
 /* ============================================
    Expertise & Impact
    ============================================ */
@@ -683,6 +743,10 @@ img {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
+}
+
+.expertise-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .expertise-card,
@@ -1139,6 +1203,259 @@ img {
 }
 
 /* ============================================
+   PlatformNEX Featured Project
+   ============================================ */
+.platformnex-hero {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 36px;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+.platformnex-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient);
+}
+
+.platformnex-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.platformnex-hero h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.platformnex-lead {
+    font-size: 1.02rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.platformnex-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 28px;
+    font-size: 0.88rem;
+    color: var(--text-lighter);
+}
+
+.platformnex-meta strong {
+    color: var(--text);
+}
+
+.platformnex-link {
+    color: var(--primary);
+    font-weight: 500;
+    transition: var(--transition-fast);
+}
+
+.platformnex-link:hover {
+    color: var(--accent);
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.metrics-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.metric-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 12px;
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+.metric-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-3px);
+}
+
+.metric-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.2;
+}
+
+.metric-label {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--text-lighter);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.subsection-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin: 48px 0 24px;
+    text-align: center;
+}
+
+.subsection-title:first-of-type {
+    margin-top: 8px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.features-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-4px);
+}
+
+.feature-card h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 0.88rem;
+    color: var(--text-light);
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.feature-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 8px;
+}
+
+.featured-lead-grid {
+    margin-top: 36px;
+    margin-bottom: 36px;
+}
+
+.featured-outcomes {
+    margin-bottom: 0;
+}
+
+.leadership-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: var(--transition);
+}
+
+.leadership-item:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+}
+
+.leadership-item h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.leadership-item p {
+    font-size: 0.88rem;
+    color: var(--text-light);
+    line-height: 1.65;
+}
+
+.competency-block {
+    margin-top: 16px;
+}
+
+.competency-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.competency-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 22px 18px;
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+.competency-item:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-3px);
+}
+
+.competency-item h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.competency-item p {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    line-height: 1.55;
+}
+
+/* ============================================
    Education Section
    ============================================ */
 .education-grid {
@@ -1400,6 +1717,10 @@ img {
         gap: 40px;
     }
 
+    .capability-strip {
+        grid-template-columns: 1fr;
+    }
+
     .proof-strip {
         grid-template-columns: repeat(2, 1fr);
         max-width: 460px;
@@ -1416,6 +1737,24 @@ img {
     }
 
     .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .expertise-grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .metrics-grid,
+    .metrics-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid,
+    .features-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .competency-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -1501,6 +1840,33 @@ img {
 
     .projects-grid {
         grid-template-columns: 1fr;
+    }
+
+    .metrics-grid,
+    .metrics-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid,
+    .features-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .leadership-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .competency-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platformnex-hero {
+        padding: 24px;
+    }
+
+    .platformnex-meta {
+        flex-direction: column;
+        gap: 8px;
     }
 
     .education-grid {
